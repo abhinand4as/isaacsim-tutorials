@@ -1,0 +1,43 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "turtlebot3_burger"
+    doc = """Generated from Composed Stage of root layer /tmp/tmpkx24unt2/turtlebot3_burger.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_tb3_burger_processed__le05ngt/usdex_tb3_burger_processed/turtlebot3_burger.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_tb3_burger_processed__le05ngt/temp_tb3_burger_processed/tb3_burger_processed.usd
+
+
+Generated from Composed Stage of root layer /home/abhinandas/ws/robotics/isaac/turtlebot_tutorial/tb3_burger_processed/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "turtlebot3_burger"
+{
+    over "Physics"
+    {
+        over "wheel_left_joint" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+        }
+
+        over "wheel_right_joint" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+        }
+    }
+}
+

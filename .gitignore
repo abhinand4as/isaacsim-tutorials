@@ -1,0 +1,38 @@
+# Isaac Sim / Omniverse
+*.kit
+*.log
+.nvidia-omniverse/
+_build/
+_compiler/
+*.pyc
+__pycache__/
+
+# USD cache
+.usd_cache/
+*.usdz_tmp
+
+# ROS 2 build artifacts
+build/
+install/
+log/
+*.egg-info/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+dist/
+.eggs/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
